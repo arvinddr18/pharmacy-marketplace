@@ -34,7 +34,7 @@ async function sendMail({ to, subject, text, html }) {
 }
 
 // Public logo URL for email headers. Update this if you move to a custom domain (e.g. https://arnora.co.in/icon-192.png).
-const LOGO_URL = 'https://pharmacy-marketplace-qwca.onrender.com/icon-192.png';
+const LOGO_URL = 'https://arnora.co.in/icon-192.png';
 const wrap = (title, body) => `
   <div style="font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:480px;margin:0 auto;color:#172033">
     <div style="background:#ffffff;padding:16px 20px;border-radius:12px 12px 0 0;border:1px solid #E5E7EB;border-bottom:none">
